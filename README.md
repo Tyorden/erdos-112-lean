@@ -12,7 +12,7 @@ Before this work, the best known bounds were 29 ≤ k(6,3) ≤ 33. The lower bou
 
 - **Author:** Tyler Satchel Orden, independent researcher, ORCID [0009-0004-9205-7422](https://orcid.org/0009-0004-9205-7422)
 - **Date of this proof:** 14 November 2026. Version 1.0 (17:22 PST) proved the bounds with two compiled search runs. Version 1.1 (the same evening) removed them, so Lean's kernel now checks the whole proof. Both versions are archived at Zenodo: all versions https://doi.org/10.5281/zenodo.24237180 (v1.0 10.5281/zenodo.24237181; v1.1 10.5281/zenodo.24241452)
-- **Paper:** T. S. Orden, *New bounds on the Erdős-Rado number k(6,3)*, submitted to The Electronic Journal of Combinatorics (November 2026). Data and code: https://doi.org/10.5281/zenodo.24064871
+- **Paper:** T. S. Orden, *New bounds on the Erdős-Rado number k(6,3)*, preprint [aiXiv:2611.02312](https://aixiv.online/abs/2611.02312) (November 2026). Data and code: https://doi.org/10.5281/zenodo.24064871
 - **Problem page:** [Erdős Problem #112](https://www.erdosproblems.com/112); community database entry in [teorth/erdosproblems](https://github.com/teorth/erdosproblems)
 
 ## The problem
